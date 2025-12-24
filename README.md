@@ -54,5 +54,3 @@ A modern, high-quality face swapping application built with **Streamlit**, **Ins
 - [InsightFace](https://github.com/deepinsight/insightface) - Face Analysis & Swapping
 - [GFPGAN](https://github.com/TencentARC/GFPGAN) - Face Restoration
 - [ONNX Runtime](https://onnxruntime.ai/) - Inference Engine
-
-# Face-Swapper
