@@ -1,0 +1,8 @@
+torchvision
+huggingface_hub
+insightface==0.7.3
+onnxruntime-gpu
+gfpgan
+opencv-python
+streamlit
+numpy<2
