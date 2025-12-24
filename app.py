@@ -145,7 +145,7 @@ with st.sidebar:
     target_placeholder = st.empty()
     target_file = st.file_uploader("Upload Target Image", type=['jpg', 'jpeg', 'png'], key="target")
     if target_file:
-        target_placeholder.image(target_file, use_container_width=True)
+        target_placeholder.image(target_file, width="stretch")
 
     st.markdown("---")
 
@@ -153,7 +153,7 @@ with st.sidebar:
     swap_placeholder = st.empty()
     swap_file = st.file_uploader("Upload Source Image", type=['jpg', 'jpeg', 'png'], key="swap")
     if swap_file:
-        swap_placeholder.image(swap_file, use_container_width=True)
+        swap_placeholder.image(swap_file, width="stretch")
 
 if target_file and swap_file:
     with st.spinner("Processing..."):
@@ -174,7 +174,7 @@ if target_file and swap_file:
 
             if result_image is not None:
                 st.success("Swap successful!")
-                st.image(result_image, caption="Swapped Image", use_container_width=True)
+                st.image(result_image, caption="Swapped Image", width="stretch")
                 
                 # Convert result to bytes for download
                 is_success, buffer = cv2.imencode(".png", cv2.cvtColor(result_image, cv2.COLOR_RGB2BGR))
