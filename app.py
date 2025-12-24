@@ -80,11 +80,12 @@ class Predictor:
         os.chdir('..')
 
         # Initialize models
+        # Initialize models
         # Note: Streamlit re-runs script on interaction, so we might want to cache this using st.cache_resource
         self.face_swapper = insightface.model_zoo.get_model('models/inswapper_128.onnx',
-                                                            providers=onnxruntime.get_available_providers())
+                                                            providers=['CPUExecutionProvider'])
         self.face_enhancer = gfpgan.GFPGANer(model_path='models/GFPGANv1.4.pth', upscale=1)
-        self.face_analyser = insightface.app.FaceAnalysis(name='buffalo_l')
+        self.face_analyser = insightface.app.FaceAnalysis(name='buffalo_s')
         self.face_analyser.prepare(ctx_id=0, det_size=(640, 640))
 
     def get_face(self, img_data):
