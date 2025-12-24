@@ -1,7 +1,7 @@
 torchvision
 huggingface_hub
 insightface==0.7.3
-onnxruntime-gpu
+onnxruntime
 gfpgan
 opencv-python
 streamlit
